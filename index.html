@@ -7,11 +7,12 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <div class="cv">
+    <header class="cv__entete">
         <h1>Zaynab Hassine</h1>
-        <p>Etudiante en Developpement des Medias Numeriques</p>
-        <img src="photo.jpeg" alt="Photo de Zaynab Hassine">
-        <ul>
+        <p class="cv__titre">Etudiante en Developpement des Medias Numeriques</p>
+        <img src="photo.jpeg" alt="Photo de Zaynab Hassine" class="cv__photo">
+        <ul class="cv__coordonnees">
             <li>
                 <a href="mailto:z.hassine2005@gmail.com">z.hassine2005@gmail.com</a>
             </li>
@@ -20,23 +21,23 @@
             </li>
         </ul>
     </header>
-    <main>
+    <main class="cv__contenu">
         <section>
             <h2>Profil</h2>
             <p>Je suis une étudiante en développement des médias numériques passionnée par la création de contenu numérique et le design interactif. Je cherche à développer mes compétences et à contribuer à des projets innovants dans le domaine du numérique.</p>
         </section>
         <section>
             <h2>Formation</h2>
-            <article>
+            <article class="formation__item">
                 <h3>Bachelor en Développement des Médias Numériques - EST Oujda</h3>
                 <time datetime="2026-11">En cours</time>
             </article>
-            <article>
+            <article class="formation__item">
                 <h3>DUT en Gestion des Réseaux et Sécurité - EST Oujda</h3>
                 <time datetime="2024-09">Septembre 2024</time> -
                 <time datetime="2026-06">Juin 2026</time>
             </article>
-            <article>
+            <article class="formation__item">
                 <h3>Baccalauréat Scientifique - Lycée la Princesse Lalla Asmae Oujda</h3>
                 <time datetime="2022-09">Septembre 2022</time> -
                 <time datetime="2023-06">Juin 2023</time>
@@ -44,7 +45,7 @@
         </section>
         <section>
             <h2>Expériences</h2>
-            <article>
+            <article class="experiences__item">
                 <h3>Stage d’Initiation - YoSoBox</h3>
                 <time datetime="2025-06">Juin 2025</time> - 
                 <time datetime="2025-07">Juillet 2025</time>
@@ -54,7 +55,7 @@
                     <li>Analyse des risques et recommandations de sécurité</li>
                 </ul>
             </article>
-            <article>
+            <article class="experiences__item">
                 <h3>Stage Technique - Province de Berkane</h3>
                 <time datetime="2026-04">Avril 2026</time> - 
                 <time datetime="2026-06">Juin 2026</time>
@@ -67,14 +68,14 @@
         </section>
         <section>
             <h2>Compétences</h2>
-            <ul>
-                <li>Développement web (HTML, CSS)</li>
-                <li>Linux(Ubuntu, Kali)</li>
-                <li>Wazuh, PfSense, Suricata</li>
-                <li>Java, Python</li>
+            <ul class="competences__liste">
+                <li class="competences__item">Développement web (HTML, CSS)</li>
+                <li class="competences__item">Linux(Ubuntu, Kali)</li>
+                <li class="competences__item">Wazuh, PfSense, Suricata</li>
+                <li class="competences__item">Java, Python</li>
             </ul>
         </section>
-        <section>
+        <section class="langues">
             <h2>Langues</h2>
             <ul>
                 <li>Arabe (langue maternelle)</li>
@@ -83,9 +84,10 @@
             </ul>
         </section>
     </main>
-    <footer>
+    <footer class="cv__footer">
         <a href="https://github.com/ZaynabHassine34">GitHub</a>
         <a href="https://www.linkedin.com/in/zaynab-hassine-293078401/">LinkedIn</a>
     </footer>
+    </div>
 </body>
 </html>
